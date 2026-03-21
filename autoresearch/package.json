@@ -1,0 +1,30 @@
+{
+  "name": "claude-skill-autoresearch",
+  "version": "1.0.0",
+  "description": "Claude Code skill: apply the autoresearch methodology to any LLM application or model training project",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node install/install.js"
+  },
+  "bin": {
+    "claude-skill-autoresearch": "install/install.js"
+  },
+  "files": [
+    "skill.md",
+    "install/",
+    "references/"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "claude-skill",
+    "llm",
+    "ai",
+    "autoresearch",
+    "prompt-engineering"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
