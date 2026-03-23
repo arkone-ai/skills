@@ -1,0 +1,27 @@
+{
+  "name": "@arkone_ai/create-skill",
+  "version": "1.0.0",
+  "description": "Claude Code skill: scaffold a new Arkone AI skill in the skills monorepo",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node install/install.js"
+  },
+  "bin": {
+    "create-skill": "install/install.js"
+  },
+  "files": [
+    "skill.md",
+    "install/"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "arkone",
+    "scaffolding",
+    "create-skill"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

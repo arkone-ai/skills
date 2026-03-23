@@ -4,14 +4,36 @@ import { copyFileSync, mkdirSync, existsSync } from 'fs';
 import { join } from 'path';
 import { homedir } from 'os';
 
-const skillsDir = join(homedir(), '.claude', 'skills');
-const src = join(import.meta.dirname, '..', 'skill.md');
-const dest = join(skillsDir, 'autoresearch.md');
+const root = join(import.meta.dirname, '..');
+const home = homedir();
 
-if (!existsSync(skillsDir)) {
-  mkdirSync(skillsDir, { recursive: true });
+// Agents that support SKILL.md-style slash commands
+const agents = [
+  { name: 'Claude Code', dir: join(home, '.claude', 'skills') },
+  { name: 'Codex',       dir: join(home, '.codex',  'skills') },
+  { name: 'Kiro',        dir: join(home, '.kiro',   'skills') },
+];
+
+const files = [
+  { src: join(root, 'skill.md'), dest: 'autoresearch.md' },
+];
+
+let installed = 0;
+for (const agent of agents) {
+  if (!existsSync(agent.dir)) continue;
+  for (const file of files) {
+    copyFileSync(file.src, join(agent.dir, file.dest));
+  }
+  console.log(`✓ ${agent.name}: ${agent.dir}`);
+  installed++;
 }
 
-copyFileSync(src, dest);
-console.log(`autoresearch skill installed → ${dest}`);
-console.log('Use /autoresearch in any Claude Code session.');
+if (installed === 0) {
+  mkdirSync(agents[0].dir, { recursive: true });
+  for (const file of files) {
+    copyFileSync(file.src, join(agents[0].dir, file.dest));
+  }
+  console.log(`✓ Claude Code: ${agents[0].dir}`);
+}
+
+console.log('\nUse /autoresearch in any supported AI session.');

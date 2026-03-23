@@ -1,7 +1,15 @@
 {
-  "name": "claude-skills",
+  "name": "arkone-ai-skills",
   "private": true,
   "workspaces": [
-    "*"
+    "*",
+    "hr-ops/*",
+    "fin-ops/*",
+    "bd-ops/*",
+    "dev/mobile/*",
+    "dev/frontend/*",
+    "dev/backend/*",
+    "dev/devops/*",
+    "dev/desktop/*"
   ]
 }

@@ -1,0 +1,33 @@
+{
+  "name": "@arkone_ai/electron-mas-checker",
+  "version": "1.0.0",
+  "description": "Claude Code skill: audit an Electron macOS app before Mac App Store submission",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node install/install.js"
+  },
+  "bin": {
+    "electron-mas-checker": "install/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "electron-mas-knowledge-base.md",
+    "install/",
+    "LICENSE"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "claude-skill",
+    "electron",
+    "mac-app-store",
+    "mas",
+    "macos",
+    "app-review",
+    "entitlements"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
