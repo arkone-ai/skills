@@ -8,6 +8,11 @@ A [Claude Code](https://claude.ai/code) skill that applies the [autoresearch](ht
 npm install -g claude-skill-autoresearch
 ```
 
+Or via Vercel Skills CLI:
+```bash
+npx skills add arkone-ai/skills --skill autoresearch
+```
+
 The skill is automatically copied to `~/.claude/skills/autoresearch.md` on install.
 
 ## Usage

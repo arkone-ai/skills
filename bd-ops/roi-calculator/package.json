@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/roi-calculator",
+  "version": "1.0.0",
+  "description": "Claude Code skill: generate branded ROI analysis documents with TCO comparison, payback period, and sensitivity analysis",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "roi-calculator": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "roi-calculator", "roi", "analysis"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

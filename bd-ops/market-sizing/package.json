@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/market-sizing",
+  "version": "1.0.1",
+  "description": "Claude Code skill: estimate TAM/SAM/SOM with top-down and bottom-up market analysis",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "market-sizing": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "market-sizing", "TAM", "market-analysis"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

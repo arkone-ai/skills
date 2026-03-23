@@ -1,0 +1,29 @@
+{
+  "name": "@arkone_ai/win-loss-analyze",
+  "version": "1.0.1",
+  "description": "Claude Code skill: analyze win/loss data to identify patterns and actionable insights",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node install/install.js"
+  },
+  "bin": {
+    "win-loss-analyze": "install/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "install/",
+    "README.md"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "arkone",
+    "bd-ops",
+    "win-loss-analyze",
+    "deal-analysis"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

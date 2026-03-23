@@ -1,0 +1,27 @@
+{
+  "name": "@arkone_ai/hr-policy",
+  "version": "1.0.0",
+  "description": "Claude Code skill: draft complete HR policy documents from a topic and key rules",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node install/install.js"
+  },
+  "bin": {
+    "hr-policy": "install/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "install/"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "arkone",
+    "hr-ops",
+    "hr-policy"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

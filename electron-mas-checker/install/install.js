@@ -15,7 +15,7 @@ const agents = [
 ];
 
 const files = [
-  { src: join(root, 'skill.md'),                        dest: 'electron-mac-app-store-checker.md' },
+  { src: join(root, 'SKILL.md'),                        dest: 'electron-mac-app-store-checker.md' },
   { src: join(root, 'electron-mas-knowledge-base.md'),  dest: 'electron-mas-knowledge-base.md' },
 ];
 

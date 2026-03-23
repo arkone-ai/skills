@@ -1,0 +1,27 @@
+{
+  "name": "@arkone_ai/handbook-section",
+  "version": "1.0.0",
+  "description": "Claude Code skill: write or rewrite employee handbook sections in plain language",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node install/install.js"
+  },
+  "bin": {
+    "handbook-section": "install/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "install/"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "arkone",
+    "hr-ops",
+    "handbook-section"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

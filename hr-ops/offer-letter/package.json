@@ -1,0 +1,27 @@
+{
+  "name": "@arkone_ai/offer-letter",
+  "version": "1.0.0",
+  "description": "Claude Code skill: generate branded offer letters as PDF/DOCX and optionally email them to candidates",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node install/install.js"
+  },
+  "bin": {
+    "offer-letter": "install/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "install/"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "arkone",
+    "hr-ops",
+    "offer-letter"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

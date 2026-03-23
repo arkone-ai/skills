@@ -42,14 +42,14 @@ Ask the user (or infer from context):
 
 ```
 <category>/<skill-name>/
-├── skill.md
+├── SKILL.md
 ├── install/
 │   └── install.js
 ├── package.json
 └── README.md
 ```
 
-### 3. Write `skill.md`
+### 3. Write `SKILL.md`
 
 Use this exact frontmatter structure:
 
@@ -58,7 +58,7 @@ Use this exact frontmatter structure:
 name: <skill-name>
 description: "<one sentence>. Use this skill when: <trigger phrases>. Also trigger for: <more phrases>."
 license: MIT
-compatibility: Designed for Claude Code
+compatibility: Claude Code, Codex, Kiro, and any agent supporting the SKILL.md standard (npx skills)
 ---
 
 # Skill: <skill-name>
@@ -99,7 +99,7 @@ const agents = [
 ];
 
 const files = [
-  { src: join(root, 'skill.md'), dest: '<skill-name>.md' },
+  { src: join(root, 'SKILL.md'), dest: '<skill-name>.md' },
   // Add more files here if the skill has a knowledge base:
   // { src: join(root, '<kb>.md'), dest: '<kb>.md' },
 ];
@@ -140,7 +140,7 @@ console.log('\nUse /<skill-name> in any supported AI session.');
     "<skill-name>": "install/install.js"
   },
   "files": [
-    "skill.md",
+    "SKILL.md",
     "install/"
   ],
   "keywords": [
@@ -172,6 +172,11 @@ A [Claude Code](https://claude.ai/code) skill that <what it does>.
 npm install -g @arkone_ai/<skill-name>
 \`\`\`
 
+Or via Vercel Skills CLI:
+\`\`\`bash
+npx skills add arkone-ai/skills --skill <skill-name>
+\`\`\`
+
 ## Usage
 
 In any Claude Code session:
@@ -199,6 +204,12 @@ Tell the user to run:
 ```bash
 cd <category>/<skill-name> && npm publish --access public
 ```
+
+Once published (or even before, once pushed to GitHub), users can also install via:
+```bash
+npx skills add arkone-ai/skills --skill <skill-name>
+```
+No extra setup needed — the `SKILL.md` file makes it automatically compatible with the Vercel Skills ecosystem.
 
 ## Output
 

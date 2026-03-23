@@ -1,0 +1,30 @@
+{
+  "name": "@arkone_ai/battlecard",
+  "version": "1.0.1",
+  "description": "Claude Code skill: generate internal competitive battlecards for sales teams",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node install/install.js"
+  },
+  "bin": {
+    "battlecard": "install/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "install/",
+    "README.md"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "arkone",
+    "bd-ops",
+    "battlecard",
+    "competitive-intel",
+    "sales"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

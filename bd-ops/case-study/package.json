@@ -1,0 +1,30 @@
+{
+  "name": "@arkone_ai/case-study",
+  "version": "1.0.1",
+  "description": "Claude Code skill: generate branded customer case studies as PDF or PPTX",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node install/install.js"
+  },
+  "bin": {
+    "case-study": "install/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "install/",
+    "README.md"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "arkone",
+    "bd-ops",
+    "case-study",
+    "customer-story",
+    "sales"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

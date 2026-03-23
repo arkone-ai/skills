@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/contract-redline",
+  "version": "1.0.0",
+  "description": "Claude Code skill: analyze contracts clause-by-clause, flag deviations, risk-rate terms, and suggest counter-language",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "contract-redline": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "contract-redline", "contract", "legal"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "@arkone_ai/cv-batch-screen",
+  "version": "1.0.0",
+  "description": "Claude Code skill: batch screen multiple CVs against a job description, rank and compare candidates",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node install/install.js"
+  },
+  "bin": {
+    "cv-batch-screen": "install/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "install/"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "arkone",
+    "hr-ops",
+    "cv-batch-screen"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

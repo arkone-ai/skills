@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/sow",
+  "version": "1.0.1",
+  "description": "Claude Code skill: generate branded Statement of Work documents with deliverables and milestones",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "sow": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "sow", "statement-of-work", "contract"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

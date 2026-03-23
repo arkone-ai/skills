@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/territory-plan",
+  "version": "1.0.0",
+  "description": "Claude Code skill: analyze target accounts and generate balanced territory assignments for sales reps",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "territory-plan": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "territory-plan", "territory", "sales"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/follow-up-sequence",
+  "version": "1.0.1",
+  "description": "Claude Code skill: generate multi-touch follow-up email sequences with send support",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "follow-up-sequence": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "follow-up-sequence", "outreach", "email"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

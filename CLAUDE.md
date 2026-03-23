@@ -24,8 +24,8 @@ node install.js
 | Step | What to do |
 |---|---|
 | 1 | `mkdir <skill-name>` |
-| 2 | Create `skill.md` — the slash command content Claude receives |
-| 3 | Create `install.js` — copies `skill.md` to `~/.claude/skills/<skill-name>.md` |
+| 2 | Create `SKILL.md` — the slash command content Claude receives |
+| 3 | Create `install.js` — copies `SKILL.md` to `~/.claude/skills/<skill-name>.md` |
 | 4 | Create `package.json` — name `claude-skill-<skill-name>`, `postinstall: "node install.js"` |
 | 5 | Create `README.md` |
 | 6 | Add entry to root `README.md` table |
@@ -35,6 +35,6 @@ node install.js
 
 - **Root `package.json`** — private npm workspace; `"workspaces": ["*"]` picks up every subfolder
 - **Each skill folder** is an independent npm package named `claude-skill-<name>`
-- **`install.js`** runs as `postinstall` hook; uses ESM (`"type": "module"`); copies `skill.md` → `~/.claude/skills/<name>.md`
-- **`skill.md`** is what Claude Code reads when the user invokes `/skill-name` — write it as instructions to Claude, not to the user
+- **`install.js`** runs as `postinstall` hook; uses ESM (`"type": "module"`); copies `SKILL.md` → `~/.claude/skills/<name>.md`
+- **`SKILL.md`** is what Claude Code reads when the user invokes `/skill-name` — write it as instructions to Claude, not to the user
 - Skills are published individually; users install with `npm install -g claude-skill-<name>`

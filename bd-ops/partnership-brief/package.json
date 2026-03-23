@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/partnership-brief",
+  "version": "1.0.0",
+  "description": "Claude Code skill: generate branded partnership proposal documents with strategic rationale and go-to-market plans",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "partnership-brief": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "partnership-brief", "partnership", "proposal"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

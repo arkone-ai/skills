@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/competitor-analysis",
+  "version": "1.0.1",
+  "description": "Claude Code skill: research competitors and produce structured comparison reports with SWOT analysis",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "competitor-analysis": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "competitor-analysis", "competitive-intelligence"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

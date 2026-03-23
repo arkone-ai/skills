@@ -1,0 +1,30 @@
+{
+  "name": "@arkone_ai/pitch-deck",
+  "version": "1.0.1",
+  "description": "Claude Code skill: generate branded pitch decks for investors, partners, or customers",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node install/install.js"
+  },
+  "bin": {
+    "pitch-deck": "install/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "install/",
+    "README.md"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "arkone",
+    "bd-ops",
+    "pitch-deck",
+    "investor",
+    "fundraising"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

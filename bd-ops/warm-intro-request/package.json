@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/warm-intro-request",
+  "version": "1.0.0",
+  "description": "Claude Code skill: craft warm introduction request emails with a connector email and forwardable blurb",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "warm-intro-request": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "warm-intro-request", "intro", "networking"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/investor-brief",
+  "version": "1.0.0",
+  "description": "Claude Code skill: research an investor or VC firm and build a structured brief for fundraising prep",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "investor-brief": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "investor-brief", "investor", "fundraising"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

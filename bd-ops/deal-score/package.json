@@ -1,0 +1,31 @@
+{
+  "name": "@arkone_ai/deal-score",
+  "version": "1.0.1",
+  "description": "Claude Code skill: score deals using MEDDIC/BANT criteria with optional CRM integration",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node install/install.js"
+  },
+  "bin": {
+    "deal-score": "install/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "install/",
+    "README.md"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "arkone",
+    "bd-ops",
+    "deal-score",
+    "meddic",
+    "pipeline",
+    "sales"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

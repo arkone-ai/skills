@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/pipeline-report",
+  "version": "1.0.0",
+  "description": "Claude Code skill: generate pipeline snapshot reports with forecast, velocity metrics, and at-risk deal analysis from CRM or CSV",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "pipeline-report": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "pipeline-report", "pipeline", "forecast"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

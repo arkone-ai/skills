@@ -10,7 +10,7 @@
     "autoresearch": "install/install.js"
   },
   "files": [
-    "skill.md",
+    "SKILL.md",
     "install/",
     "references/"
   ],

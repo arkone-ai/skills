@@ -1,0 +1,30 @@
+{
+  "name": "@arkone_ai/outbound-playbook",
+  "version": "1.0.1",
+  "description": "Claude Code skill: generate complete outbound BD playbooks with sequences, templates, and KPIs",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node install/install.js"
+  },
+  "bin": {
+    "outbound-playbook": "install/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "install/",
+    "README.md"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "arkone",
+    "bd-ops",
+    "outbound-playbook",
+    "sales",
+    "outreach"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

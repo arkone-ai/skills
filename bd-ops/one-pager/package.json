@@ -1,0 +1,30 @@
+{
+  "name": "@arkone_ai/one-pager",
+  "version": "1.0.1",
+  "description": "Claude Code skill: generate branded one-page company or product overviews as PDF",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node install/install.js"
+  },
+  "bin": {
+    "one-pager": "install/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "install/",
+    "README.md"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "arkone",
+    "bd-ops",
+    "one-pager",
+    "product-sheet",
+    "sales"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

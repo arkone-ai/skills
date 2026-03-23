@@ -1,0 +1,30 @@
+{
+  "name": "@arkone_ai/rfp-analyze",
+  "version": "1.0.1",
+  "description": "Claude Code skill: analyze RFPs with compliance matrix and go/no-go recommendation",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node install/install.js"
+  },
+  "bin": {
+    "rfp-analyze": "install/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "install/",
+    "README.md"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "arkone",
+    "bd-ops",
+    "rfp-analyze",
+    "rfp",
+    "proposal"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "@arkone_ai/clean-my-mac",
+  "version": "1.0.0",
+  "description": "Claude Code skill: diagnose and clean up your Mac — kill runaway processes, stop unnecessary services, clear caches, free RAM",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node install/install.js"
+  },
+  "bin": {
+    "clean-my-mac": "install/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "install/"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "arkone",
+    "personal",
+    "clean-my-mac",
+    "mac-cleanup",
+    "macos"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

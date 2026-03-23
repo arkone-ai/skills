@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/pilot-proposal",
+  "version": "1.0.0",
+  "description": "Claude Code skill: generate branded lightweight pilot/POC proposal documents with success criteria and timeline",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "pilot-proposal": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "pilot-proposal", "pilot", "poc"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "@arkone_ai/meeting-brief",
+  "version": "1.0.1",
+  "description": "Claude Code skill: generate pre-meeting briefing documents with attendee research and talking points",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node install/install.js"
+  },
+  "bin": {
+    "meeting-brief": "install/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "install/",
+    "README.md"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "arkone",
+    "bd-ops",
+    "meeting-brief",
+    "sales-prep",
+    "business-development"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

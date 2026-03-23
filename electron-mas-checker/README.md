@@ -37,6 +37,12 @@ cp SKILL.md electron-mas-knowledge-base.md \
   ~/.claude/skills/electron-mas-checker/
 ```
 
+### Vercel Skills CLI (any supported agent)
+
+```bash
+npx skills add arkone-ai/skills --skill electron-mas-checker
+```
+
 ### Claude.ai (browser/desktop)
 
 1. ZIP this folder so the folder itself is at the root:

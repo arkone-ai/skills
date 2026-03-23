@@ -1,0 +1,30 @@
+{
+  "name": "@arkone_ai/proposal",
+  "version": "1.0.1",
+  "description": "Claude Code skill: generate branded commercial proposals with scope, pricing, and terms",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node install/install.js"
+  },
+  "bin": {
+    "proposal": "install/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "install/",
+    "README.md"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "arkone",
+    "bd-ops",
+    "proposal",
+    "sales",
+    "business-development"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

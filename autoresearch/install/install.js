@@ -15,7 +15,7 @@ const agents = [
 ];
 
 const files = [
-  { src: join(root, 'skill.md'), dest: 'autoresearch.md' },
+  { src: join(root, 'SKILL.md'), dest: 'autoresearch.md' },
 ];
 
 let installed = 0;

@@ -10,7 +10,7 @@
     "create-skill": "install/install.js"
   },
   "files": [
-    "skill.md",
+    "SKILL.md",
     "install/"
   ],
   "keywords": [

@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/intro-tracker",
+  "version": "1.0.0",
+  "description": "Claude Code skill: track warm introductions pipeline with local CSV — add, update, and analyze intro requests",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "intro-tracker": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "intro-tracker", "introductions", "networking"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

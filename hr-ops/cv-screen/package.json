@@ -1,0 +1,27 @@
+{
+  "name": "@arkone_ai/cv-screen",
+  "version": "1.0.0",
+  "description": "Claude Code skill: screen a candidate CV against a job description with structured fit analysis",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node install/install.js"
+  },
+  "bin": {
+    "cv-screen": "install/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "install/"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "arkone",
+    "hr-ops",
+    "cv-screen"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
