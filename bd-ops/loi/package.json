@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/loi",
+  "version": "1.0.0",
+  "description": "Claude Code skill: generate a branded Letter of Intent (LOI) document as PDF or Markdown",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "loi": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "loi"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

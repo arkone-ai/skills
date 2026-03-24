@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/timezone-optimizer",
+  "version": "1.0.0",
+  "description": "Claude Code skill: find optimal meeting times across multiple timezones with ranked options and a ready-to-copy announcement",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "timezone-optimizer": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "timezone-optimizer"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

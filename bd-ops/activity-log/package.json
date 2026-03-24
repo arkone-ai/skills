@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/activity-log",
+  "version": "1.0.0",
+  "description": "Claude Code skill: log a sales activity (call, meeting, email, demo) to CRM and a local activity log file",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "activity-log": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "activity-log"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

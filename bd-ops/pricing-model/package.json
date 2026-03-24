@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/pricing-model",
+  "version": "1.0.0",
+  "description": "Claude Code skill: recommend a pricing strategy with model options, tier architecture, sensitivity analysis, and go-to-market pricing",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "pricing-model": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "pricing-model"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

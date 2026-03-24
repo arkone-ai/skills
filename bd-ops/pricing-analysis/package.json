@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/pricing-analysis",
+  "version": "1.0.0",
+  "description": "Claude Code skill: research competitor pricing and generate a competitive pricing comparison report",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "pricing-analysis": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "pricing-analysis"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

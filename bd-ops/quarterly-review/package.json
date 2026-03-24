@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/quarterly-review",
+  "version": "1.0.0",
+  "description": "Claude Code skill: generate a branded QBR deck (PPTX or PDF) with pipeline metrics and next quarter planning",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "quarterly-review": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "quarterly-review"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

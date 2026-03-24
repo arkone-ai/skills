@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/pitch-practice",
+  "version": "1.0.0",
+  "description": "Claude Code skill: simulate tough pitch Q&A, score your pitch, and get coaching feedback",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "pitch-practice": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "pitch-practice"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

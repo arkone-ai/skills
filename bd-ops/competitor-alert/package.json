@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/competitor-alert",
+  "version": "1.0.0",
+  "description": "Claude Code skill: search for competitor news and post formatted intelligence alerts to Slack or Teams",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "competitor-alert": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "competitor-alert"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

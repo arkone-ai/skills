@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/deal-create",
+  "version": "1.0.0",
+  "description": "Claude Code skill: create a new deal in CRM with contact, deal record, association, and initial note",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "deal-create": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "deal-create"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

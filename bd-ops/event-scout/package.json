@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/event-scout",
+  "version": "1.0.0",
+  "description": "Claude Code skill: research and curate industry events for BD, speaking, and sponsorship opportunities",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "event-scout": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "event-scout"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

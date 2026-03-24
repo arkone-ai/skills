@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/schedule-meeting",
+  "version": "1.0.0",
+  "description": "Claude Code skill: draft a meeting invite and optionally book it via cal.com, Google Calendar, or Outlook",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "schedule-meeting": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "schedule-meeting"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/event-collateral",
+  "version": "1.0.0",
+  "description": "Claude Code skill: generate a set of branded event collateral (booth handout, talk track card, post-event email template)",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "event-collateral": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "event-collateral"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

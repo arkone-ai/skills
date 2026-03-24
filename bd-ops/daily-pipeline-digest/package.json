@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/daily-pipeline-digest",
+  "version": "1.0.0",
+  "description": "Claude Code skill: generate and post a daily BD pipeline digest to Slack, Teams, or email",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "daily-pipeline-digest": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "daily-pipeline-digest"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

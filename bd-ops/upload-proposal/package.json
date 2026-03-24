@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/upload-proposal",
+  "version": "1.0.0",
+  "description": "Claude Code skill: upload a proposal or BD document to Google Drive, SharePoint, or Dropbox with auto-versioning and CRM linking",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "upload-proposal": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "upload-proposal"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

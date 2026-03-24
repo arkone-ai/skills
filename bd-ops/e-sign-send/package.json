@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/e-sign-send",
+  "version": "1.0.0",
+  "description": "Claude Code skill: send a document for e-signature via DocuSign, HelloSign (Dropbox Sign), or PandaDoc",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "e-sign-send": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "e-sign-send"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

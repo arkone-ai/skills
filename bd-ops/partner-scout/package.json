@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/partner-scout",
+  "version": "1.0.0",
+  "description": "Claude Code skill: research and shortlist potential business partners with fit scoring and outreach openers",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "partner-scout": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "partner-scout"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

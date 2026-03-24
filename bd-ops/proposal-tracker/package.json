@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/proposal-tracker",
+  "version": "1.0.0",
+  "description": "Claude Code skill: check signing status of e-sign documents and post status change alerts to Slack or Teams",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "proposal-tracker": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "proposal-tracker"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/referral-program",
+  "version": "1.0.0",
+  "description": "Claude Code skill: design a customer referral program with incentive options, break-even math, email templates, and launch plan",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "referral-program": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "referral-program"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

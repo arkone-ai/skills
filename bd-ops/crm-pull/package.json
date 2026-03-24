@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/crm-pull",
+  "version": "1.0.0",
+  "description": "Claude Code skill: pull deals, contacts, activities, or forecast data from HubSpot, Salesforce, or Pipedrive",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "crm-pull": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "crm-pull"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

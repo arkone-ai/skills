@@ -1,0 +1,12 @@
+{
+  "name": "@arkone_ai/deal-alert",
+  "version": "1.0.0",
+  "description": "Claude Code skill: post formatted deal update alerts to Slack or Microsoft Teams",
+  "type": "module",
+  "scripts": { "postinstall": "node install/install.js" },
+  "bin": { "deal-alert": "install/install.js" },
+  "files": ["SKILL.md", "install/", "README.md"],
+  "keywords": ["claude", "claude-code", "arkone", "bd-ops", "deal-alert"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
